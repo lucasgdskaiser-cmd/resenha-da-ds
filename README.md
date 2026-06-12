@@ -1,1 +1,0 @@
-# resenha-da-ds
